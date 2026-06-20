@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.env
+
+# Build outputs
+frontend/dist/
+backend/database.sqlite
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+.vite/
